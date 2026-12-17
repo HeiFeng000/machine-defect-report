@@ -1,0 +1,20 @@
+【作品集摘要卡】
+作品名稱：機台不良率每日／每週統計與圖表
+作者：黑風｜Python自動化
+完成日期：2026/12/17
+
+【解決什麼問題】
+模擬工廠 10 種機種、12 台機台、7 天資料，統計每日／每週不良率，找出異常機台，並輸出給客戶可直接看的報表與趨勢圖。
+
+【成果數字】
+- 一週總產量：84,662
+- 一週總不良數：2,839
+- 整週不良率：3.35%
+- 最高不良日：2026-12-15（3.94%）
+- 最差機台前三名：機台06（4.39%）、機台07（4.32%）、機台09（4.16%）
+
+【使用技術】
+Python、CSV 讀寫、字典分組統計、迴圈、排序、錯誤排查、Excel 圖表、AI 協作開發
+
+【檔案包】
+machine_report.py、data.csv、analyze_report.py、worst_machines.py、export_summary.py、daily_summary.csv、daily_summary_chart.xlsx、worst_machines.csv、README.txt
